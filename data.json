@@ -1251,7 +1251,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": null
+        "lastSent": "2026-12-23T23:38:44.336Z"
       },
       "updatedAt": 1787924679222
     },
