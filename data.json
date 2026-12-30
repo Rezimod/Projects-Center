@@ -204,7 +204,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-29T13:18:16.284Z"
+        "lastSent": "2026-12-30T12:33:34.465Z"
       }
     },
     {
@@ -440,7 +440,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-29T13:18:16.284Z"
+        "lastSent": "2026-12-30T12:33:34.465Z"
       }
     },
     {
@@ -1251,7 +1251,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-29T13:18:16.284Z"
+        "lastSent": "2026-12-30T12:33:34.465Z"
       },
       "updatedAt": 1787924679222
     },
@@ -2228,8 +2228,8 @@
       "weeklyWeekday": "15:00"
     },
     "telegramLog": {
-      "dailyTaskDigestSentOn": "2026-12-29",
-      "weeklyTaskDigestSentOn": "2026-12-29"
+      "dailyTaskDigestSentOn": "2026-12-30",
+      "weeklyTaskDigestSentOn": "2026-12-30"
     }
   },
   "activity": [
