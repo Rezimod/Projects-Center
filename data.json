@@ -204,7 +204,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-31T12:52:34.536Z"
+        "lastSent": "2027-01-01T13:24:37.082Z"
       }
     },
     {
@@ -440,7 +440,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-31T12:52:34.536Z"
+        "lastSent": "2027-01-01T13:24:37.082Z"
       }
     },
     {
@@ -1251,7 +1251,7 @@
       "reminder": {
         "enabled": true,
         "timing": "oneweek",
-        "lastSent": "2026-12-31T12:52:34.536Z"
+        "lastSent": "2027-01-01T13:24:37.082Z"
       },
       "updatedAt": 1787924679222
     },
